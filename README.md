@@ -1,4 +1,4 @@
-# Nestora demo homepage
+# Chainpuria Infra demo homepage
 
 Frontend-only real-estate discovery demo built with Next.js App Router, TypeScript, and plain CSS.
 
